@@ -2,7 +2,7 @@
 layout: page
 title: Red Abalone Aquaculture
 description: A summer internship at the Southwest Fisheries Science Center with NOAA! 
-img: assets/img/7.jpg
+img: assets/img/abalone.jpg
 importance: 3
 category: Current Research Projects
 ---

@@ -8,17 +8,23 @@ category: Current Research Projects
 related_publications: false
 ---
 
----
-
 ## Background
+
+---
 
 The [Symons Lab](https://www.symonslab.com/) was where I got my very first taste of research! To set the stage for this work, here's some background on the lab: <br>
 
 Our fieldwork takes place in mountain lakes of the Eastern Sierra Nevada where we use long-term databases, mesocosm experiments, and field surveys to understand changes in lake community, function, and structure against anthropogenic changes. The Eastern Sierra Nevada holds itself as a 'natural laboratory' as lakes of the region have been stocked with non-native fish starting in the late 1800s. These non-native fish have led to many complex ecological changes for the region. Overtime, a mosaic of varying fish histories have risen, leading to a perfect chance to study lake recovery. This area is just one of the many research areas the Symons Lab has touched upon, but this is the context my project takes place!**I study the dynamics of functional and taxonomic recovery of zooplankton post fish-removal**.
 
----
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/lake.jpg" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
 
 ## Why Functional Recovery? A Whole-Lake Experiment in a National Park
+
+---
 
 My project focuses on the dynamic of functional and taxanomic recovery of zooplankton post fish-removal. In collaboration with the Sequoia Kings Canyon National Park Service, we utilized a set of three lakes (all with varying fish histories) to determine the dynamics of recovery over time. Does functional or community reassembly happen first? The idea is that the function, as well as functional traits (i.e. body size), recover first as different species can fufill the same niche. On the other hand, taxanomic recovery of to reference state may take longer as those species may be ill fit in the newly post-disturbed environment, an idea especially important to management in the face of climate change. <br>
 
@@ -36,9 +42,9 @@ My project focuses on the dynamic of functional and taxanomic recovery of zoopla
 
 In terms of methods, I used microscopy to identify each zooplankton tow net sample, which were taken annually over a period of 7 years. Each sample would be enumerated, taxanomically identified, and pictures were taken to measure body length of each species. It's kind of amazing how much information you can get out of a simple tow sample! Using this information I could determine if functional or taxanomic recovery had occured at all. 
 
----
-
 ## Summer Field Season: Work in the Mountains
+
+---
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -64,6 +70,8 @@ In terms of methods, I used microscopy to identify each zooplankton tow net samp
 </div>
 
 ### Sediment Cores Display the History of Lakes
+
+---
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
