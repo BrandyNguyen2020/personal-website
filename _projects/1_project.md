@@ -22,7 +22,7 @@ Our fieldwork takes place in mountain lakes of the Eastern Sierra Nevada where w
     </div>
 </div>
 
-## Why Functional Recovery? A Whole-Lake Experiment in a National Park
+## A Whole-Lake Experiment in a National Park
 
 ---
 
