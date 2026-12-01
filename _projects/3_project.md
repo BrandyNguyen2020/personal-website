@@ -16,9 +16,9 @@ In the summer of 2026 I was awarded the William M. Lapenta Internship by NOAA! A
 <br>
 This summer program placed me at the Southwest Fisheries Science Center (SWFSC) in La Jolla, San Diego where I got to work closely with the White Abalone Recovery Program and abaone aquaculture as a whole. California was home to the largest wild-harvest abalone fisheries in the United States, however by 1997 all commercial wild-harvest abalone fisheries closed due to a myriad of factors. Today, abalone aquaculture has become an important facet to restoring the imperiled abalone of California. There exists two major categories of abalone aquaculture within the state:<br>
 <br>
-1. Restoration aquaculture, which primarily focuses on the white abalone, where larvae are reared in aquarium-settings and outplanted into the wild
+1. Restoration aquaculture, which primarily focuses on the white abalone, where larvae are reared in aquarium-settings and outplanted into the wild <br>
 <br>
-2. Commercial aquaculture, which focuses on the red abalone, and follows a similar pathway as above, however of course, the abalone are reared for consumption
+2. Commercial aquaculture, which focuses on the red abalone, and follows a similar pathway as above, however of course, the abalone are reared for consumption <br>
 <br>
 <strong>To that end, this project focused on improving production of healthy larvae for commercial aquaculture efforts involving red abalone. By examining the effect of gamete age on fertilization and hatching rates overtime, farmers and lab personnel can utilize this information to increase production of abalone during spawning operations. A technical memorandium for NOAA Fisheries is being produced out of this work, so check back here for the publication.</strong> More specific project details are down below! 
 </p>
