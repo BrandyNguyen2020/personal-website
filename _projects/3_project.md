@@ -53,20 +53,20 @@ Myself holding a red abalone in hand.
 <div class="row">
   <div class="col-sm mt-3 mt-md-0">
     <video class="img-fluid rounded z-depth-1 w-100" controls preload="metadata">
-      <source src="{{ '/assets/video/female.mp4' | relative_url }}" type="video/mp4">
+      <source src="{{ '/assets/video/female2.mp4' | relative_url }}" type="video/mp4">
       Your browser does not support the video tag.
     </video>
   </div>
   <div class="col-sm mt-3 mt-md-0">
     <video class="img-fluid rounded z-depth-1 w-100" controls preload="metadata">
-      <source src="{{ '/assets/video/male.mp4' | relative_url }}" type="video/mp4">
+      <source src="{{ '/assets/video/male1.mp4' | relative_url }}" type="video/mp4">
       Your browser does not support the video tag.
     </video>
   </div>
 </div>
 
 <p style="font-size: 1.20rem;">
- The entire premise of this project relied on inducing spawning of abalone, so here's so quick videos of what a spawning abalone looks like! In total, I had the opportunity to undertake 7 'spawn days' which oftentimes strecthed over 10+ hours and very early morning starts! 
+ The entire premise of this project relied on inducing spawning of abalone, so here's some images of what a spawning abalone looks like! In total, I had the opportunity to undertake 7 'spawn days' which oftentimes strecthed over 10+ hours and very early morning starts! 
 </p>
 
 ## Fertilization Under the Scope
