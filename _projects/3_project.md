@@ -51,12 +51,18 @@ Myself holding a red abalone in hand.
 ---
 
 <div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/video/female.mp4" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/male.mp4" class="img-fluid rounded z-depth-1" %}
-    </div>
+  <div class="col-sm mt-3 mt-md-0">
+    <video class="img-fluid rounded z-depth-1 w-100" controls preload="metadata">
+      <source src="{{ '/assets/video/female.mp4' | relative_url }}" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+  <div class="col-sm mt-3 mt-md-0">
+    <video class="img-fluid rounded z-depth-1 w-100" controls preload="metadata">
+      <source src="{{ '/assets/video/male.mp4' | relative_url }}" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
 </div>
 
 <p style="font-size: 1.20rem;">
@@ -105,7 +111,7 @@ Here's an image of what veliger abalone larvae looks like! It takes about 2 days
         {% include figure.liquid loading="eager" path="assets/img/experiment.jpg" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/whiteablone.jpg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/whiteabalone.jpg" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -114,7 +120,7 @@ Some unrelated images but! The image to the left is what spawning induction look
 
 
 <p style="font-size: 1.20rem;">
-Since a publication is being produced out of this work (first-author by me!), I'll let the publication speak for itself. My mentors and I are hoping to take this project to be presented at a conference so check back here for those results. For now, I'll share my personal insights from this summer internship. 
-
+Since a publication is being produced out of this work (first-author by me!), I'll let the publication speak for itself. My mentors and I are hoping to take this project to be presented at a conference so check back here for those results. For now, I'll share my personal insights from this summer internship. <br>
+<br>
 Being able to work at NOAA and the White Abalone Recovery Program has long been a dream for me. As such, having experienced this opportunity earlier on in my career has been very defining for how I conduct research and where I see myself professionally. Becoming a federal research scientist is still my goal, but this internship gave me a lot of insight on how I may be able to achieve that and some of the caveats to such a career. I'm all for learning the in-n-out's of a career pathway. 
 </p>

@@ -13,9 +13,9 @@ related_publications: false
 ---
 
 <p style="font-size: 1.20rem;">
-The [Symons Lab](https://www.symonslab.com/) was where I got my very first taste of research! To set the stage for this work, here's some background on the lab: <br>
-
-Our fieldwork takes place in mountain lakes of the Eastern Sierra Nevada where we use long-term databases, mesocosm experiments, and field surveys to understand changes in lake community, function, and structure against anthropogenic changes. The Eastern Sierra Nevada holds itself as a 'natural laboratory' as lakes of the region have been stocked with non-native fish starting in the late 1800s. These non-native fish have led to many complex ecological changes for the region. Overtime, a mosaic of varying fish histories have risen, leading to a perfect chance to study lake recovery. This area is just one of the many research areas the Symons Lab has touched upon, but this is the context my project takes place!**I study the dynamics of functional and taxonomic recovery of zooplankton post fish-removal**.
+The Symons Lab was where I got my very first taste of research! To set the stage for this work, here's some background on the lab: <br>
+<br>
+Our fieldwork takes place in mountain lakes of the Eastern Sierra Nevada where we use long-term databases, mesocosm experiments, and field surveys to understand changes in lake community, function, and structure against anthropogenic changes. The Eastern Sierra Nevada holds itself as a 'natural laboratory' as lakes of the region have been stocked with non-native fish starting in the late 1800s. These non-native fish have led to many complex ecological changes for the region. Overtime, a mosaic of varying fish histories have risen, leading to a perfect chance to study lake recovery. This area is just one of the many research areas the Symons Lab has touched upon, but this is the context my project takes place! I study the dynamics of functional and taxonomic recovery of zooplankton post fish-removal.
 </p>
 
 <div class="row">
@@ -31,7 +31,7 @@ Our fieldwork takes place in mountain lakes of the Eastern Sierra Nevada where w
 
 <p style="font-size: 1.20rem;">
 My project focuses on the dynamic of functional and taxanomic recovery of zooplankton post fish-removal. In collaboration with the Sequoia Kings Canyon National Park Service, we utilized a set of three lakes (all with varying fish histories) to determine the dynamics of recovery over time. Does functional or community reassembly happen first? The idea is that the function, as well as functional traits (i.e. body size), recover first as different species can fufill the same niche. On the other hand, taxanomic recovery of to reference state may take longer as those species may be ill fit in the newly post-disturbed environment, an idea especially important to management in the face of climate change. <br>
-
+<br>
  A publication is soon to come out of this work, so I'll let the publication do most of talking...when it comes out, that is...
 </p>
 

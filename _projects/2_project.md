@@ -31,8 +31,7 @@ The Southern California Coastal Waters Research Project is a joint-appointed age
 
 <p style="font-size: 1.20rem;">
     Pteropods are a type of pelagic sea snail, and they serve as a model organism to quantify the biological impact of ocean acidification (OA) via their shell dissolution. SCCWRP has been working with collaborators from UC San Diego and the Northwest Fisheries Science Center to create a standerdized protocol for quantifying what shell dissolution looks like based on a grading system. The use of pteropods as a model organism is still a relatively new method, and the project is still in development, but is cool nonetheless! <br>
-
-
+    <br>
     <strong>Now, the work I do related to this project is apart of data collection.</strong> I used a Standard Electron Microscope to capture topographic images of many, many pteropod shells. These images were then manually assessed, where patches of shell dissolution are then outlined to quantify the impact of OA. The images provided are an example of what shell dissolution looks like! The right shell represents a relatively 'intact' shell, whereas the left shell represents one with severe dissolution. 
 </p>
 
