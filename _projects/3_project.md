@@ -20,7 +20,7 @@ This summer program placed me at the Southwest Fisheries Science Center (SWFSC) 
 <br>
 2. Commercial aquaculture, which focuses on the red abalone, and follows a similar pathway as above, however of course, the abalone are reared for consumption
 <br>
-**To that end, this project focused on improving production of healthy larvae for commercial aquaculture efforts involving red abalone. By examining the effect of gamete age on fertilization and hatching rates overtime, farmers and lab personnel can utilize this information to increase production of abalone during spawning operations. A technical memorandium for NOAA Fisheries is being produced out of this work, so check back here for the publication.** More specific project details are down below! 
+<strong>To that end, this project focused on improving production of healthy larvae for commercial aquaculture efforts involving red abalone. By examining the effect of gamete age on fertilization and hatching rates overtime, farmers and lab personnel can utilize this information to increase production of abalone during spawning operations. A technical memorandium for NOAA Fisheries is being produced out of this work, so check back here for the publication.</strong> More specific project details are down below! 
 </p>
 
 <div class="row">
